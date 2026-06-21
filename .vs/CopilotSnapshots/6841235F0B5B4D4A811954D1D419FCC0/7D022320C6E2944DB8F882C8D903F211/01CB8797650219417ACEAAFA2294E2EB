@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="multiformulario.SecondPage"
+             Title="Welcome"
+             BackgroundColor="#F5F1E8">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="25"
+        VerticalOptions="Center"
+        HorizontalOptions="Fill">
+
+        <Label
+            Text="✓ Login Successful!"
+            FontSize="26"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            TextColor="#00AA00" />
+
+        <Label
+            Text="Your Credentials"
+            FontSize="20"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            TextColor="#333333"
+            Margin="0,20,0,0" />
+
+        <Label
+            Text="Username:"
+            FontSize="14"
+            FontAttributes="Bold"
+            TextColor="#333333"
+            Margin="0,15,0,0" />
+
+        <Frame
+            BorderColor="#0078D4"
+            CornerRadius="8"
+            Padding="15"
+            HasShadow="True"
+            BackgroundColor="White">
+            <Label
+                x:Name="LoginLabel"
+                Text=""
+                FontSize="16"
+                FontAttributes="Bold"
+                TextColor="#0078D4" />
+        </Frame>
+
+        <Label
+            Text="Password:"
+            FontSize="14"
+            FontAttributes="Bold"
+            TextColor="#333333"
+            Margin="0,15,0,0" />
+
+        <Frame
+            BorderColor="#0078D4"
+            CornerRadius="8"
+            Padding="15"
+            HasShadow="True"
+            BackgroundColor="White">
+            <Label
+                x:Name="PasswordLabel"
+                Text=""
+                FontSize="16"
+                FontAttributes="Bold"
+                TextColor="#0078D4" />
+        </Frame>
+
+        <Button
+            x:Name="BackButton"
+            Text="Return to Login"
+            BackgroundColor="#0078D4"
+            Clicked="OnBackClicked"
+            FontAttributes="Bold"
+            Padding="15"
+            Margin="0,30,0,0"
+            TextColor="White"
+            CornerRadius="8" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

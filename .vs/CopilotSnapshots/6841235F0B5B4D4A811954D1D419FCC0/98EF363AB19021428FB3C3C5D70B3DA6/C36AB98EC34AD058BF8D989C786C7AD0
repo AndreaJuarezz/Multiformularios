@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="multiformulario.SecondPage"
+             Title="Second Form"
+             BackgroundImageSource="background.png">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="20"
+        VerticalOptions="Center">
+
+        <Image
+            Source="app_icon.png"
+            HeightRequest="120"
+            Aspect="AspectFit"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Welcome!"
+            FontSize="24"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            TextColor="White" />
+
+        <Label
+            Text="Your Login:"
+            FontSize="14"
+            FontAttributes="Bold"
+            TextColor="White" />
+
+        <Frame
+            BorderColor="White"
+            CornerRadius="5"
+            Padding="10"
+            HasShadow="False"
+            BackgroundColor="#E8F4F8">
+            <Label
+                x:Name="LoginLabel"
+                Text=""
+                FontSize="16"
+                TextColor="Black" />
+        </Frame>
+
+        <Label
+            Text="Your Password:"
+            FontSize="14"
+            FontAttributes="Bold"
+            TextColor="White" />
+
+        <Frame
+            BorderColor="White"
+            CornerRadius="5"
+            Padding="10"
+            HasShadow="False"
+            BackgroundColor="#E8F4F8">
+            <Label
+                x:Name="PasswordLabel"
+                Text=""
+                FontSize="16"
+                TextColor="Black" />
+        </Frame>
+
+        <Button
+            x:Name="BackButton"
+            Text="Return to Login"
+            BackgroundColor="#0078D4"
+            Clicked="OnBackClicked"
+            FontAttributes="Bold"
+            Padding="10"
+            Margin="0,20,0,0" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

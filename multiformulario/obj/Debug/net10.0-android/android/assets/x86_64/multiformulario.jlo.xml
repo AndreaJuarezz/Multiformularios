@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc642ae94f3b79b0abb7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="multiformulario.MainActivity, multiformulario">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc642ae94f3b79b0abb7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="multiformulario.MainApplication, multiformulario" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="multiformulario" module-name="multiformulario.dll">
+    <type assembly-qualified-name="multiformulario.MainActivity, multiformulario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="multiformulario.MainActivity" java-key="crc642ae94f3b79b0abb7.MainActivity" managed-key="multiformulario.MainActivity" partial-assembly-qualified-name="multiformulario.MainActivity, multiformulario" />
+    <type assembly-qualified-name="multiformulario.MainApplication, multiformulario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="multiformulario.MainApplication" java-key="crc642ae94f3b79b0abb7.MainApplication" managed-key="multiformulario.MainApplication" partial-assembly-qualified-name="multiformulario.MainApplication, multiformulario" />
+  </acw-types>
+</api>

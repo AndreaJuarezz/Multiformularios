@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="multiformulario" mvid="0fa3d86b2b354f42a35e81a1f2194bd6">
+  <java-to-managed>
+    <entry java-name="crc642ae94f3b79b0abb7/MainActivity" managed-name="multiformulario.MainActivity, multiformulario" managed-type-token-id="33554441" />
+    <entry java-name="crc642ae94f3b79b0abb7/MainApplication" managed-name="multiformulario.MainApplication, multiformulario" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc642ae94f3b79b0abb7/MainActivity" managed-name="multiformulario.MainActivity, multiformulario" managed-type-token-id="33554441" />
+    <entry java-name="crc642ae94f3b79b0abb7/MainApplication" managed-name="multiformulario.MainApplication, multiformulario" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>
